@@ -27,12 +27,12 @@ export function ServiceAreaSection() {
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
-          {/* Clean SVG 60-Mile Houston Service Radius Visual */}
+          {/* Clean SVG Greater Houston Coverage Visual */}
           <div className="lg:col-span-5">
             <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-8">
               <div className="flex items-center justify-between text-xs font-medium text-slate-500">
                 <span>Greater Houston Coverage</span>
-                <span className="tabular-nums">~60-Mile Radius</span>
+                <span className="tabular-nums">Surrounding Areas</span>
               </div>
 
               <div className="mt-6 flex items-center justify-center">
@@ -40,9 +40,9 @@ export function ServiceAreaSection() {
                   viewBox="0 0 320 320"
                   className="h-64 w-64 sm:h-72 sm:w-72"
                   role="img"
-                  aria-label="Diagram showing Houston TX and surrounding communities within an approximate 60 mile service radius"
+                  aria-label="Diagram showing Houston TX and surrounding communities"
                 >
-                  {/* Concentric 60-mile / 40-mile / 20-mile coverage rings */}
+                  {/* Illustrative coverage rings */}
                   <circle
                     cx="160"
                     cy="160"
@@ -118,7 +118,7 @@ export function ServiceAreaSection() {
                     textAnchor="middle"
                     className="fill-[#1E4E79] text-[10px] font-semibold"
                   >
-                    60-Mile Service Boundary
+                    Greater Houston Area
                   </text>
                 </svg>
               </div>
@@ -129,7 +129,7 @@ export function ServiceAreaSection() {
           <div className="lg:col-span-7">
             <p className="text-sm font-semibold text-[#1E4E79]">Service Area</p>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-[#0F2942] sm:text-4xl">
-              Serving Houston, TX and communities within 60 miles
+              Serving Houston, TX and communities
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
               Based in the Greater Houston area, MG Gutters travels across the
@@ -185,7 +185,7 @@ export function ServiceAreaSection() {
             </div>
 
             <p className="mt-6 text-sm text-slate-600">
-              Outside these cities but within roughly 60 miles of Houston? Call{' '}
+              Outside these cities? Call{' '}
               <a
                 href={BUSINESS_INFO.phoneHref}
                 className="font-semibold text-[#EA580C] underline-offset-4 hover:underline tabular-nums"

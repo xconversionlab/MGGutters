@@ -35,12 +35,12 @@ export const BUSINESS_INFO = {
   name: 'MG Gutters',
   legalNote: "Montoya's General Gutter",
   tagline: 'Protect your home with quality gutters and reliable service',
-  phoneDisplay: '(610) 772-0808',
-  phoneHref: 'tel:+16107720808',
+  phoneDisplay: '(713) 282-0395',
+  phoneHref: 'tel:+17132820395',
   email: 'contact@mggutters.com',
   emailHref: 'mailto:contact@mggutters.com',
   serviceAreaHeadline: 'Houston, TX and surrounding areas',
-  serviceAreaRadius: 'Within approximately 60 miles of Houston',
+  serviceAreaRadius: 'Houston and surrounding areas',
 } as const;
 
 export const SERVICES: ServiceItem[] = [

@@ -42,7 +42,7 @@ export function Hero() {
       <div className="relative mx-auto max-w-6xl px-4 py-20 sm:px-6 sm:py-28 lg:px-8 lg:py-32">
         <div className="max-w-2xl">
           <p className="text-sm font-medium text-sky-200">
-            Houston, TX <span aria-hidden="true" className="mx-2 text-sky-400">·</span> 60-Mile Service Radius
+            Houston, TX <span aria-hidden="true" className="mx-2 text-sky-400">·</span> Surrounding Areas
           </p>
 
           <h1 className="mt-4 font-display text-4xl font-bold leading-[1.1] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
@@ -87,7 +87,7 @@ export function Hero() {
           <div className="py-4 sm:px-6">
             <p className="text-xs font-medium text-sky-300">Coverage Area</p>
             <p className="mt-1 text-sm font-semibold text-white tabular-nums">
-              Houston, TX + 60-Mile Surrounding Areas
+              Houston, TX + Surrounding Areas
             </p>
           </div>
           <div className="py-4 sm:pl-6">

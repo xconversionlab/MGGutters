@@ -17,7 +17,7 @@ function getDetails(){const d=Object.fromEntries(new FormData(form));delete d.we
 function emailDraft(){
  const d=getDetails();
  const body=encodeURIComponent(Object.entries(d).map(([k,v])=>k+': '+v).join('\n'));
- status.textContent='Your email draft is ready. Please send it in your email app, or call (610) 772-0808.';
+ status.textContent='Your email draft is ready. Please send it in your email app, or call (713) 282-0395.';
  track('estimate_email_draft',{});
  location.href='mailto:contact@mggutters.com?subject=MG%20Gutters%20estimate%20request&body='+body;
 }
@@ -32,7 +32,7 @@ form?.addEventListener('submit',async event=>{
  const response=await fetch('/api/estimate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
  const result=await response.json();if(!response.ok||!result.ok)throw Error(result.error||'Unable to deliver request.');
  track('generate_lead',{method:'estimate_form'});status.textContent='Thank you! Your estimate request has been delivered.';form.reset();
- }catch{status.textContent='Online delivery is unavailable. Send an email request below or call (610) 772-0808.';available=false;submit.textContent='Prepare email request ↗';}
+ }catch{status.textContent='Online delivery is unavailable. Send an email request below or call (713) 282-0395.';available=false;submit.textContent='Prepare email request ↗';}
  finally{submit.disabled=false;}
 });
 const viewer=document.getElementById('photoViewer');
