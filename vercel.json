@@ -3,5 +3,5 @@
   "outputDirectory": "dist",
   "framework": null,
   "trailingSlash": true,
-  "installCommand": "true"
+  "installCommand": "npm install --omit=dev"
 }

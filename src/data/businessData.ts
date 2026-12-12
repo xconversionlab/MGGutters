@@ -33,7 +33,6 @@ export interface ReviewPlaceholderSlot {
 
 export const BUSINESS_INFO = {
   name: 'MG Gutters',
-  legalNote: "Montoya's General Gutter",
   tagline: 'Protect your home with quality gutters and reliable service',
   phoneDisplay: '(713) 282-0395',
   phoneHref: 'tel:+17132820395',

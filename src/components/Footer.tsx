@@ -29,7 +29,7 @@ export function Footer() {
               {BUSINESS_INFO.tagline}.
             </p>
             <p className="mt-2 text-xs text-slate-400">
-              {BUSINESS_INFO.legalNote} · Houston, TX
+              Houston, TX
             </p>
           </div>
 

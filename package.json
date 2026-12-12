@@ -8,5 +8,8 @@
     "dev": "node scripts/build.mjs && npx --yes serve dist",
     "preview": "npx --yes serve dist",
     "lint": "node --check scripts/build.mjs && node --check api/estimate.js && node --check public/site.js"
+  },
+  "dependencies": {
+    "nodemailer": "^7.0.0"
   }
 }

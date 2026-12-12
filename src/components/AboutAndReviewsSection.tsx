@@ -19,7 +19,7 @@ export function AboutAndReviewsSection() {
                 Quality gutters and reliable local service you can count on
               </h2>
               <p className="mt-5 text-base leading-relaxed text-slate-200">
-                At {BUSINESS_INFO.name} ({BUSINESS_INFO.legalNote}), every
+                At {BUSINESS_INFO.name}, every
                 project starts with one goal: protecting your home from water
                 damage with properly sized gutters, tight fascia fastening, and
                 clean drainage away from your foundation.

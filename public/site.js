@@ -31,7 +31,7 @@ form?.addEventListener('submit',async event=>{
  try{
  const response=await fetch('/api/estimate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
  const result=await response.json();if(!response.ok||!result.ok)throw Error(result.error||'Unable to deliver request.');
- track('generate_lead',{method:'estimate_form'});status.textContent='Thank you! Your estimate request has been delivered.';form.reset();
+ track('generate_lead',{method:'estimate_form'});status.textContent='Thank you! Your estimate request has been accepted for delivery.';form.reset();
  }catch{status.textContent='Online delivery is unavailable. Send an email request below or call (713) 282-0395.';available=false;submit.textContent='Prepare email request ↗';}
  finally{submit.disabled=false;}
 });
