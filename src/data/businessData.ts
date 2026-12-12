@@ -37,8 +37,8 @@ export const BUSINESS_INFO = {
   tagline: 'Protect your home with quality gutters and reliable service',
   phoneDisplay: '(610) 772-0808',
   phoneHref: 'tel:+16107720808',
-  email: 'Montoyasgeneralgutter@outlook.com',
-  emailHref: 'mailto:Montoyasgeneralgutter@outlook.com',
+  email: 'contact@mggutters.com',
+  emailHref: 'mailto:contact@mggutters.com',
   serviceAreaHeadline: 'Houston, TX and surrounding areas',
   serviceAreaRadius: 'Within approximately 60 miles of Houston',
 } as const;

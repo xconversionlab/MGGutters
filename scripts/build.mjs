@@ -3,7 +3,7 @@ import path from 'node:path';
 const out='dist';
 fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});fs.cpSync('public',out,{recursive:true});
 const base=(process.env.SITE_URL||'https://mggutters.com').replace(/\/$/,'');
-const phone='(610) 772-0808', tel='tel:+16107720808', email='Montoyasgeneralgutter@outlook.com';
+const phone='(610) 772-0808', tel='tel:+16107720808', email='contact@mggutters.com';
 const services=[
 ['seamless-gutters','Seamless gutter installation','5-inch and 6-inch custom-fit gutters designed for your roofline.','0034','Seamless gutters are continuous runs with fewer joints than sectional gutters, reducing potential leak points. The right size depends on roof area, pitch, and runoff.','Choose 5-inch or 6-inch profiles after assessing roof size and drainage needs.','What size gutters do I need?','A 5-inch or 6-inch gutter may suit your home; roof size, slope, and downspout capacity determine the best fit.'],
 ['gutter-cleaning','Gutter cleaning','Clear debris and restore the path for rainwater.','0056','Leaves, pine needles and roof grit can block gutters and downspouts. Cleaning helps restore drainage and reveal damage that needs attention.','Inspect after major storms and when you see overflow or plants growing in the gutter.','How often should Houston gutters be cleaned?','Inspect them regularly, especially after storms and leaf fall. Homes near mature trees may need more frequent cleaning.'],

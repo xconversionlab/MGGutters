@@ -19,7 +19,7 @@ function emailDraft(){
  const body=encodeURIComponent(Object.entries(d).map(([k,v])=>k+': '+v).join('\n'));
  status.textContent='Your email draft is ready. Please send it in your email app, or call (610) 772-0808.';
  track('estimate_email_draft',{});
- location.href='mailto:Montoyasgeneralgutter@outlook.com?subject=MG%20Gutters%20estimate%20request&body='+body;
+ location.href='mailto:contact@mggutters.com?subject=MG%20Gutters%20estimate%20request&body='+body;
 }
 function valid(){if(form.elements.website.value)return false;if(!form.reportValidity())return false;const d=getDetails();if(!/^(1)?\d{10}$/.test(d.phone.replace(/\D/g,''))){status.textContent='Please enter a valid US phone number.';form.elements.phone.focus();return false;}return true;}
 document.getElementById('emailfallback')?.addEventListener('click',()=>{if(valid())emailDraft();});
