@@ -47,3 +47,7 @@ if(viewer&&typeof viewer.showModal==='function'){
  viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
  viewer.addEventListener('close',()=>{viewer.querySelector('.photo-frame').replaceChildren();previous?.focus();});
 }
+
+for(const comparison of document.querySelectorAll('.comparison')){const range=comparison.querySelector('input[type=range]');if(!range)continue;const update=()=>comparison.style.setProperty('--before',range.value+'%');range.addEventListener('input',update);for(const button of comparison.querySelectorAll('[data-compare]'))button.addEventListener('click',()=>{range.value=button.dataset.compare;update()});update();}
+
+for(const comparison of document.querySelectorAll('.comparison')){const stage=comparison.querySelector('.comparison-stage'),handle=comparison.querySelector('.comparison-divider'),range=comparison.querySelector('input[type=range]');if(!stage||!handle||!range)continue;const drag=e=>{const box=stage.getBoundingClientRect();range.value=Math.max(25,Math.min(75,Math.round((e.clientX-box.left)/box.width*100)));range.dispatchEvent(new Event('input'));};handle.addEventListener('pointerdown',e=>{e.preventDefault();handle.setPointerCapture(e.pointerId);drag(e)});handle.addEventListener('pointermove',e=>{if(handle.hasPointerCapture(e.pointerId))drag(e)});}
