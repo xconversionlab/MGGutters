@@ -1,0 +1,6 @@
+{
+  "name": "MG Gutters",
+  "description": "Protect your home with quality gutters and reliable service. Seamless 5-inch and 6-inch gutter installation, cleaning, repairs, leaf guards, and downspouts in Houston, TX and surrounding areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
