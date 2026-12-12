@@ -3,5 +3,12 @@
   "outputDirectory": "dist",
   "framework": null,
   "trailingSlash": true,
-  "installCommand": "npm install --omit=dev"
+  "installCommand": "npm install --omit=dev",
+  "redirects": [
+    {
+      "source": "/services/gutter-repairs",
+      "destination": "/services/seamless-gutters/",
+      "permanent": true
+    }
+  ]
 }

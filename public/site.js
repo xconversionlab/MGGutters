@@ -1,6 +1,6 @@
 const form=document.getElementById('quote');
 const status=document.getElementById('formstatus');
-const serviceNames={'seamless-gutters':'Seamless gutter installation','gutter-cleaning':'Gutter cleaning','gutter-repairs':'Gutter repair','leaf-guards':'Gutter guard installation','downspouts':'Downspout installation and repair'};
+const serviceNames={'seamless-gutters':'Seamless gutter installation','gutter-cleaning':'Gutter cleaning','leaf-guards':'Gutter guard installation','downspouts':'Downspout installation and repair'};
 const params=new URLSearchParams(location.search);
 if(form&&serviceNames[params.get('service')])form.elements.service.value=serviceNames[params.get('service')];
 const campaign={};
@@ -9,7 +9,7 @@ for(const key of ['utm_source','utm_medium','utm_campaign']){
 }
 try{const saved=JSON.parse(sessionStorage.getItem('mg_campaign')||'{}');Object.assign(saved,campaign);sessionStorage.setItem('mg_campaign',JSON.stringify(saved));Object.assign(campaign,saved);}catch{}
 function track(event,detail){window.dataLayer=window.dataLayer||[];window.dataLayer.push({event,...detail});}
-document.addEventListener('click',event=>{const a=event.target.closest('a');if(!a)return;if(a.protocol==='tel:')track('phone_click',{});else if(a.protocol==='mailto:')track('email_click',{});else if(a.hash==='#estimate')track('estimate_cta_click',{});});
+document.addEventListener('click',event=>{const a=event.target.closest('a');if(!a)return;if(a.protocol==='tel:')track('phone_click',{});else if(a.protocol==='sms:')track('sms_click',{});else if(a.protocol==='mailto:')track('email_click',{});else if(a.hash==='#estimate')track('estimate_cta_click',{});});
 let available=null;
 const submit=document.getElementById('quote-submit');
 if(form){fetch('/api/estimate',{cache:'no-store'}).then(r=>r.json()).then(r=>{available=r.available===true;if(!available){submit.textContent='Prepare email request ↗';status.textContent='You can send your request from your email app or call us directly.';}}).catch(()=>{available=false;submit.textContent='Prepare email request ↗';status.textContent='Send an email request or call us directly.';});}
